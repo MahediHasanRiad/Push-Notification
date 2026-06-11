@@ -18,6 +18,7 @@ app.get('/', async (req, res) => {
 
     res.status(200).json(send)
 })
+app.use()
 
 app.listen(3000, () => {
     console.log('server on port 3000...')
