@@ -1,20 +1,14 @@
-import { useState } from "react";
-import { requestPermission } from "./utils/firebase-utils";
+import { messagePermission } from "./utils/firebase";
+
 
 
 function App() {
 
-  const [fcmToken, setFcmToken] = useState<any>(null)
-
   const getToken = async () => {
-  try {
-    const token = await requestPermission()
-
-    console.log('FCM Token:', token)
-  } catch (error) {
-    console.error('FCM Error:', error)
+    const token = await messagePermission()
+    console.log('token', token)
   }
-}
+  
 
   return (
     <div>

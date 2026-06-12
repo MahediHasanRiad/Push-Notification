@@ -43,4 +43,7 @@
     "moduleDetection": "force",
     "skipLibCheck": true,
   }
+  ,
+  "include": ["**/*"],
+  "exclude": ["node_modules", "dist"]
 }
